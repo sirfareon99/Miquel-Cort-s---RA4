@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilos.css">
+    <title>ConspirationFest 2026</title>
+</head>
+<body>
+    <!-- UN POCO DE CONTEXTO DE LA PÁGINA, CONVENCIÓN DE CONSPIRACIONES, LOREM IPSUM PARA RELLENAR INFO -->
+    <h1>ConspirationFest 2026</h1>
+    <h2>La verdad está aquí dentro</h2>
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quod et dolorem, voluptates sit, ipsa fugit odio iusto, dicta inventore iure quidem provident a iste molestiae ratione velit aliquam. Dolorum, ea? Lorem ipsum dolor, sit amet consectetur adipisicing elit. Animi tempore molestiae consectetur repudiandae deleniti? Soluta, sint. Deserunt illum obcaecati atque quas exercitationem quae quasi non, culpa suscipit ullam? Nostrum, inventore.</p>
+
+    <!-- FORMULARIO -->
+    <form id="formulario_conspirationfest" class="formulario-conspirationfest" novalidate>
+        <div> <!-- NOMBRES Y APELLIDOS -->
+            <label for="nombre">Nombre y apellidos</label>
+            <input type="text" name="nombre" id="nombre" required> 
+            <div id="error_nombre_apellidos"></div>
+        </div>
+
+        <div> <!-- CORREO ELECTRONICO -->
+            <label for="mail">Correo electrónico</label>
+            <input type="email" id="mail" name="mail" required>
+            <div id="error_mail"></div>
+        </div>
+
+        <div> <!-- TIPO DE ENTRADA (SI ES OBSERVADOR U ORADOR) -->
+            <h4>Entradas</h4>
+            <label for="entrada_orador">
+                <input type="radio" name="entrada" value="orador" id="orador_entrada" required>
+                Orador
+            </label>
+
+            <label for="entrada_oyente"><input type="radio" name="entrada" value="oyente">Oyente</label>
+
+            <div id="error_entrada"></div>
+
+        </div>
+
+        <div> <!-- EDAD -->
+            <label for="edad">Edad
+                <input type="number" name="edad" id="edad" min="18" max="100" required>
+            </label>
+            <div id="error_edad"></div>
+        </div>
+
+        <div> <!-- FECHA -->
+            <label for="fecha_evento">Fecha de evento</label>
+            <input type="date" id="fecha_evento" name="fecha_evento" required>
+        </div>
+
+        <div> <!-- RECUADRO PARA EXPLICAR PORQUÉ QUIERES PARTICIPAR-->
+            <label for="porque_quieres_participar">Porqué quieres participar</label>
+            <textarea  id="porque_quieres_participar" name="porque_quieres_participar" minlength="10"></textarea>
+            <div id="error_motivo_porque_participar"></div>
+        </div>
+
+        <div>
+            <button type="submit">Enviar formulario</button>
+        </div>
+
+
+    </form>
+    
+</body>
+
+<script src="validacion.js"></script>
+
+<footer>
+    Miquel Cortés - Desarrollo y publicación de un formulario web validado
+</footer>
+</html>
